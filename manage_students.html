@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Students | Placement Management System</title>
+    <link rel="stylesheet" href="css/manage_students.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Placement Management System</h1>
+        <h2>Admin Panel</h2>
+
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="admin_dashboard.html">Admin Dashboard</a> |
+            <a href="add_job.html">Add Job</a> |
+            <a href="manage_applications.html">Manage Applications</a> |
+            <a href="login.html">Logout</a>
+        </nav>
+
+        <hr>
+    </header>
+
+    <main>
+
+        <h2>Manage Students</h2>
+
+        <p>View and search registered student records.</p>
+
+        <section>
+            <h3>Search Students</h3>
+
+            <form action="#" method="get">
+
+                <label for="search">Student Name or Email:</label><br>
+                <input
+                    type="search"
+                    id="search"
+                    name="search"
+                    placeholder="Enter student name or email"
+                >
+
+                <br><br>
+
+                <label for="branch">Branch:</label><br>
+                <select id="branch" name="branch">
+                    <option value="">All Branches</option>
+                    <option value="CSIT">CSIT</option>
+                    <option value="CSE">CSE</option>
+                    <option value="IT">IT</option>
+                    <option value="ECE">ECE</option>
+                    <option value="ME">Mechanical</option>
+                </select>
+
+                <br><br>
+
+                <button type="submit">Search</button>
+                <button type="reset">Clear</button>
+
+            </form>
+        </section>
+
+        <hr>
+
+        <section>
+            <h3>Registered Students</h3>
+
+            <table border="1" cellpadding="8" cellspacing="0">
+
+                <thead>
+                    <tr>
+                        <th>Student ID</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Phone</th>
+                        <th>Branch</th>
+                        <th>Semester</th>
+                        <th>CGPA</th>
+                        <th>Backlogs</th>
+                        <th>Applications</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Rahul Sharma</td>
+                        <td>rahul@example.com</td>
+                        <td>9876543210</td>
+                        <td>CSIT</td>
+                        <td>5</td>
+                        <td>7.50</td>
+                        <td>0</td>
+                        <td>
+                            <a href="manage_applications.html">
+                                View Applications
+                            </a>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>Aman Verma</td>
+                        <td>aman@example.com</td>
+                        <td>9876501234</td>
+                        <td>CSE</td>
+                        <td>5</td>
+                        <td>6.80</td>
+                        <td>1</td>
+                        <td>
+                            <a href="manage_applications.html">
+                                View Applications
+                            </a>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td>Priya Singh</td>
+                        <td>priya@example.com</td>
+                        <td>9876512340</td>
+                        <td>IT</td>
+                        <td>5</td>
+                        <td>8.20</td>
+                        <td>0</td>
+                        <td>
+                            <a href="manage_applications.html">
+                                View Applications
+                            </a>
+                        </td>
+                    </tr>
+                </tbody>
+
+            </table>
+        </section>
+
+        <br>
+
+        <a href="admin_dashboard.html">Back to Admin Dashboard</a>
+
+    </main>
+
+    <footer>
+        <hr>
+        <p>&copy; 2026 Student Placement Management System</p>
+    </footer>
+
+</body>
+
+</html>

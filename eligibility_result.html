@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Eligibility Checker - Student Placement System</title>
+    <link rel="stylesheet" href="css/eligibility_result.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Placement Management System</h1>
+        <h2>Job Eligibility Checker</h2>
+
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="student_dashboard.html">Dashboard</a> |
+            <a href="available_jobs.html">Available Jobs</a> |
+            <a href="applications.html">My Applications</a> |
+            <a href="login.html">Logout</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+
+        <section>
+            <h2>Check Your Eligibility</h2>
+
+            <p>
+                Enter your academic details and select a job to
+                check whether you meet its eligibility criteria.
+            </p>
+
+            <form action="#" method="post">
+
+                <label for="job">Select Job:</label>
+                <br>
+
+                <select id="job" name="job" required>
+                    <option value="">Select a Job</option>
+                    <option value="python_developer">Python Developer</option>
+                    <option value="web_developer">Web Developer</option>
+                    <option value="data_analyst">Data Analyst</option>
+                </select>
+
+                <br><br>
+
+                <label for="branch">Your Branch:</label>
+                <br>
+
+                <select id="branch" name="branch" required>
+                    <option value="">Select Branch</option>
+                    <option value="CSIT">CSIT</option>
+                    <option value="CSE">CSE</option>
+                    <option value="IT">IT</option>
+                    <option value="ECE">ECE</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <br><br>
+
+                <label for="cgpa">Your Current CGPA:</label>
+                <br>
+
+                <input
+                    type="number"
+                    id="cgpa"
+                    name="cgpa"
+                    min="0"
+                    max="10"
+                    step="0.01"
+                    placeholder="Enter your CGPA"
+                    required
+                >
+
+                <br><br>
+
+                <label for="backlogs">Active Backlogs:</label>
+                <br>
+
+                <input
+                    type="number"
+                    id="backlogs"
+                    name="backlogs"
+                    min="0"
+                    placeholder="Enter number of backlogs"
+                    required
+                >
+
+                <br><br>
+
+                <button type="submit">Check Eligibility</button>
+
+            </form>
+
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Eligibility Result</h2>
+
+            <p>
+                Your eligibility result will appear here after
+                the eligibility checker is connected to the backend.
+            </p>
+
+            <h3>Possible Results</h3>
+
+            <ul>
+                <li>Eligible — You meet the job criteria.</li>
+                <li>Not Eligible — You do not meet one or more criteria.</li>
+            </ul>
+
+            <h3>Eligibility Criteria</h3>
+
+            <ul>
+                <li>Minimum CGPA required for the selected job.</li>
+                <li>Branch must be included in the eligible branches.</li>
+                <li>Active backlogs must meet the company's requirements.</li>
+            </ul>
+
+        </section>
+
+        <hr>
+
+        <p>
+            <a href="available_jobs.html">Back to Available Jobs</a>
+            |
+            <a href="student_dashboard.html">Back to Dashboard</a>
+        </p>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 Student Placement Management System</p>
+    </footer>
+
+</body>
+
+</html>

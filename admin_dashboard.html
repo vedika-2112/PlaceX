@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard - Student Placement System</title>
+    <link rel="stylesheet" href="css/admin_dashboard.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Placement Management System</h1>
+        <h2>Admin Dashboard</h2>
+
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="admin_dashboard.html">Dashboard</a> |
+            <a href="add_job.html">Add New Job</a> |
+            <a href="manage_applications.html">Manage Applications</a> |
+            <a href="login.html">Logout</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+
+        <section>
+            <h2>Welcome, Admin!</h2>
+            <p>Manage student placements, job opportunities and applications.</p>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Placement Overview</h2>
+
+            <table border="1" cellpadding="10" cellspacing="0">
+
+                <thead>
+                    <tr>
+                        <th>Category</th>
+                        <th>Total</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Registered Students</td>
+                        <td>150</td>
+                        <td><a href="manage_students.html">View Students</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>Available Jobs</td>
+                        <td>25</td>
+                        <td><a href="add_job.html">Manage Jobs</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>Job Applications</td>
+                        <td>85</td>
+                        <td><a href="manage_applications.html">View Applications</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>Selected Students</td>
+                        <td>20</td>
+                        <td><a href="manage_applications.html">View Results</a></td>
+                    </tr>
+                </tbody>
+
+            </table>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Job Management</h2>
+
+            <p>Add new job vacancies and define eligibility criteria.</p>
+
+            <ul>
+                <li>Create job listings.</li>
+                <li>Set minimum CGPA requirements.</li>
+                <li>Select eligible branches.</li>
+                <li>Set active backlog restrictions.</li>
+                <li>Enter company name and salary package.</li>
+            </ul>
+
+            <a href="add_job.html">Add New Job</a>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Student Management</h2>
+
+            <p>View registered students and their academic information.</p>
+
+            <a href="manage_students.html">Manage Students</a>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Application Management</h2>
+
+            <p>Review applications and update selection statuses.</p>
+
+            <ul>
+                <li>Pending</li>
+                <li>Shortlisted</li>
+                <li>Rejected</li>
+                <li>Selected</li>
+            </ul>
+
+            <a href="manage_applications.html">Manage Applications</a>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Placement Reports</h2>
+
+            <p>Review placement statistics and student selection records.</p>
+
+            <a href="placement_reports.html">View Placement Reports</a>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 Student Placement Management System</p>
+    </footer>
+
+</body>
+
+</html>

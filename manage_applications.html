@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Applications | Placement Management System</title>
+    <link rel="stylesheet" href="css/manage_applications.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Placement Management System</h1>
+        <h2>Admin Panel</h2>
+
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="admin_dashboard.html">Admin Dashboard</a> |
+            <a href="add_job.html">Add New Job</a> |
+            <a href="login.html">Logout</a>
+        </nav>
+
+        <hr>
+    </header>
+
+    <main>
+
+        <h2>Manage Student Applications</h2>
+        <p>View applications and manage their current status.</p>
+
+        <section>
+            <h3>Search Applications</h3>
+
+            <form action="#" method="get">
+
+                <label for="search">Student Name or Email:</label><br>
+                <input
+                    type="search"
+                    id="search"
+                    name="search"
+                    placeholder="Enter student name or email"
+                >
+
+                <br><br>
+
+                <label for="job_role">Job Role:</label><br>
+                <select id="job_role" name="job_role">
+                    <option value="">All Jobs</option>
+                    <option value="Python Developer">Python Developer</option>
+                    <option value="Web Developer">Web Developer</option>
+                    <option value="Data Analyst">Data Analyst</option>
+                </select>
+
+                <br><br>
+
+                <label for="status">Application Status:</label><br>
+                <select id="status" name="status">
+                    <option value="">All Statuses</option>
+                    <option value="Pending">Pending</option>
+                    <option value="Shortlisted">Shortlisted</option>
+                    <option value="Selected">Selected</option>
+                    <option value="Rejected">Rejected</option>
+                </select>
+
+                <br><br>
+
+                <button type="submit">Search</button>
+                <button type="reset">Clear</button>
+
+            </form>
+        </section>
+
+        <hr>
+
+        <section>
+            <h3>Application Records</h3>
+
+            <table border="1" cellpadding="8" cellspacing="0">
+
+                <thead>
+                    <tr>
+                        <th>Application ID</th>
+                        <th>Student Name</th>
+                        <th>Email</th>
+                        <th>Company</th>
+                        <th>Job Role</th>
+                        <th>CGPA</th>
+                        <th>Applied Date</th>
+                        <th>Resume</th>
+                        <th>Current Status</th>
+                        <th>Update Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>101</td>
+                        <td>Rahul Sharma</td>
+                        <td>rahul@example.com</td>
+                        <td>Rj Solutions</td>
+                        <td>Python Developer</td>
+                        <td>7.5</td>
+                        <td>2026-10-10</td>
+                        <td>
+                            <a href="#" target="_blank">View Resume</a>
+                        </td>
+                        <td>Pending</td>
+                        <td>
+                            <form action="#" method="post">
+                                <input
+                                    type="hidden"
+                                    name="application_id"
+                                    value="101"
+                                >
+
+                                <select name="status" required>
+                                    <option value="">Select Status</option>
+                                    <option value="Pending">Pending</option>
+                                    <option value="Shortlisted">Shortlisted</option>
+                                    <option value="Selected">Selected</option>
+                                    <option value="Rejected">Rejected</option>
+                                </select>
+
+                                <button type="submit">Update</button>
+                            </form>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>102</td>
+                        <td>Aman Verma</td>
+                        <td>aman@example.com</td>
+                        <td>TCS</td>
+                        <td>Web Developer</td>
+                        <td>6.8</td>
+                        <td>2026-10-12</td>
+                        <td>
+                            <a href="#" target="_blank">View Resume</a>
+                        </td>
+                        <td>Shortlisted</td>
+                        <td>
+                            <form action="#" method="post">
+                                <input
+                                    type="hidden"
+                                    name="application_id"
+                                    value="102"
+                                >
+
+                                <select name="status" required>
+                                    <option value="">Select Status</option>
+                                    <option value="Pending">Pending</option>
+                                    <option value="Shortlisted">Shortlisted</option>
+                                    <option value="Selected">Selected</option>
+                                    <option value="Rejected">Rejected</option>
+                                </select>
+
+                                <button type="submit">Update</button>
+                            </form>
+                        </td>
+                    </tr>
+                </tbody>
+
+            </table>
+        </section>
+
+        <br>
+
+        <a href="admin_dashboard.html">Back to Admin Dashboard</a>
+
+    </main>
+
+    <footer>
+        <hr>
+        <p>&copy; 2026 Student Placement Management System</p>
+    </footer>
+
+</body>
+</html>

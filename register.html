@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="css/register.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Placement Management System</h1>
+        <h2>Student Registration</h2>
+        <p>Create your account to explore placement opportunities.</p>
+    </header>
+
+    <main>
+
+        <form action="#" method="post">
+
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <label for="fullname">Full Name:</label>
+                <br>
+                <input type="text" id="fullname" name="fullname"
+                       placeholder="Enter your full name" required>
+                <br><br>
+
+                <label for="email">Email Address:</label>
+                <br>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email" required>
+                <br><br>
+
+                <label for="phone">Mobile Number:</label>
+                <br>
+                <input type="tel" id="phone" name="phone"
+                       placeholder="Enter your mobile number"
+                       pattern="[0-9]{10}" maxlength="10" required>
+                <br><br>
+
+                <label for="dob">Date of Birth:</label>
+                <br>
+                <input type="date" id="dob" name="dob" required>
+                <br><br>
+
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>Academic Information</legend>
+
+                <label for="college">College Name:</label>
+                <br>
+                <input type="text" id="college" name="college"
+                       placeholder="Enter your college name" required>
+                <br><br>
+
+                <label for="branch">Branch:</label>
+                <br>
+                <select id="branch" name="branch" required>
+                    <option value="">Select Branch</option>
+                    <option value="CSIT">CSIT</option>
+                    <option value="CSE">Computer Science Engineering</option>
+                    <option value="IT">Information Technology</option>
+                    <option value="ECE">Electronics and Communication</option>
+                    <option value="ME">Mechanical Engineering</option>
+                    <option value="CE">Civil Engineering</option>
+                    <option value="Other">Other</option>
+                </select>
+                <br><br>
+
+                <label for="semester">Current Semester:</label>
+                <br>
+                <select id="semester" name="semester" required>
+                    <option value="">Select Semester</option>
+                    <option value="1">1st Semester</option>
+                    <option value="2">2nd Semester</option>
+                    <option value="3">3rd Semester</option>
+                    <option value="4">4th Semester</option>
+                    <option value="5">5th Semester</option>
+                    <option value="6">6th Semester</option>
+                    <option value="7">7th Semester</option>
+                    <option value="8">8th Semester</option>
+                </select>
+                <br><br>
+
+                <label for="cgpa">Current CGPA:</label>
+                <br>
+                <input type="number" id="cgpa" name="cgpa"
+                       placeholder="Enter your CGPA"
+                       min="0" max="10" step="0.01" required>
+                <br><br>
+
+                <label for="backlogs">Active Backlogs:</label>
+                <br>
+                <input type="number" id="backlogs" name="backlogs"
+                       min="0" value="0" required>
+                <br><br>
+
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>Account Security</legend>
+
+                <label for="password">Create Password:</label>
+                <br>
+                <input type="password" id="password" name="password"
+                       placeholder="Create a password" required>
+                <br><br>
+
+                <label for="confirm_password">Confirm Password:</label>
+                <br>
+                <input type="password" id="confirm_password"
+                       name="confirm_password"
+                       placeholder="Re-enter your password" required>
+                <br><br>
+
+            </fieldset>
+
+            <br>
+
+            <button type="submit">Register</button>
+            <button type="reset">Clear Form</button>
+
+        </form>
+
+        <p>
+            Already have an account?
+            <a href="login.html">Login Here</a>
+        </p>
+
+        <p>
+            <a href="index.html">Back to Home</a>
+        </p>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Student Placement Management System</p>
+    </footer>
+
+</body>
+
+</html>

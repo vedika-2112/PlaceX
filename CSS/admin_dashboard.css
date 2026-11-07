@@ -1,0 +1,146 @@
+/* CSS for Admin Dashboard page */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f6fc;
+    color: #263247;
+    line-height: 1.5;
+}
+
+header {
+    background: linear-gradient(135deg, #172b4d, #1769e8);
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+header h1 {
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+header h2 {
+    font-size: 20px;
+    margin-bottom: 17px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 8px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+hr {
+    display: none;
+}
+
+main {
+    width: 92%;
+    max-width: 1100px;
+    margin: 28px auto;
+}
+
+main section {
+    background-color: white;
+    padding: 22px;
+    margin-bottom: 20px;
+    border-radius: 9px;
+    box-shadow: 0 3px 14px rgba(20, 40, 75, 0.06);
+}
+
+main section h2 {
+    color: #172b4d;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+main section p {
+    color: #718096;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+main table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+}
+
+main th,
+main td {
+    padding: 14px;
+    border: 1px solid #e1e7f0;
+    text-align: left;
+    font-size: 13px;
+}
+
+main th {
+    background-color: #eaf1fc;
+    color: #172b4d;
+}
+
+main tr:nth-child(even) {
+    background-color: #f8faff;
+}
+
+main td a,
+main section > a {
+    color: #1769e8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+main td a:hover,
+main section > a:hover {
+    text-decoration: underline;
+}
+
+main ul {
+    padding-left: 22px;
+    margin: 10px 0 17px;
+    color: #526078;
+    font-size: 14px;
+}
+
+main li {
+    margin-bottom: 7px;
+}
+
+footer {
+    text-align: center;
+    background-color: #172b4d;
+    color: #dce6f5;
+    padding: 15px;
+    font-size: 12px;
+}
+
+@media screen and (max-width: 650px) {
+    main {
+        width: 95%;
+    }
+
+    main section {
+        padding: 16px;
+        overflow-x: auto;
+    }
+
+    main table {
+        min-width: 550px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 6px;
+    }
+}
