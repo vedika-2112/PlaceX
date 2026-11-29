@@ -21,7 +21,7 @@ header {
     grid-column: 1;
     grid-row: 1;
     min-height: 100vh;
-    background: linear-gradient(135deg, #5546d8, #167cda);
+    background: linear-gradient(135deg, #5546d8, #1bbb33);
     color: white;
     display: flex;
     flex-direction: column;
