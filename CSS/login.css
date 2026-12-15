@@ -1,79 +1,166 @@
 @import url("style.css");
 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body {
     min-height: 100vh;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: 1fr auto
-}
-
-header {
-    grid-row: 1/span 2;
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    background: linear-gradient(120deg, #f8fcff, #dbeafe);
+    font-family: Arial, sans-serif;
+    color: #034469;
+}
+
+/* Header */
+
+header {
+    background: #f8fcff;
+    padding: 18px 6%;
     text-align: center;
-    padding: 40px;
-    background: linear-gradient(150deg, var(--blue), #5b3fe0);
-    color: #fff
+    border-bottom: 1px solid #dce8f0;
 }
 
-header::before {
-    content: "";
-    display: block;
-    width: 300px;
-    height: 300px;
-    background-image: url("../image/1796893261212.png");
-    background-size: contain;
-    background-repeat: no-repeat;
-    background-position: center;
-    align-self: center;
-    margin-bottom: -85px;
-}
-
- 
 header p {
-    color: #e4eaff
+    font-size: 20px;
+    font-weight: bold;
+    color: #034469;
 }
+
+/* Main Login Section */
 
 main {
-    align-self: center;
-    justify-self: center;
-    width: min(420px, 92%);
-    background: #fff;
-    padding: 32px;
-    border-radius: 14px;
-    box-shadow: 0 12px 35px #0d5bff1f;
-    margin-top: 30px
+    width: 100%;
+    max-width: 430px;
+    margin: auto;
+    padding: 35px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(3, 68, 105, 0.12);
+    border: 1px solid #e1edf5;
 }
+
+/* Heading */
 
 main h2 {
-    text-align: center
-}
-
-form button[type=submit] {
-    width: 100%
-}
-
-main>p {
     text-align: center;
-    margin-top: 12px
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: #034469;
 }
 
-#msg:empty {
-    display: none
+main > p {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 18px;
+    font-size: 14px;
 }
 
-@media(max-width:800px) {
-    body {
-        display: block
-    }
+/* Form */
 
-    header {
-        padding: 24px
-    }
+form {
+    margin-top: 5px;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #034469;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #cbdde8;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    background: #f8fcff;
+    color: #034469;
+    transition: 0.3s;
+}
+
+/* Input Focus */
+
+input:focus,
+select:focus {
+    border-color: #034469;
+    box-shadow: 0 0 0 3px rgba(3, 68, 105, 0.10);
+    background: #ffffff;
+}
+
+/* Login Button */
+
+button {
+    width: 100%;
+    padding: 13px;
+    background: #034469;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #05618f;
+    transform: translateY(-2px);
+}
+
+/* Links */
+
+a {
+    color: #034469;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    color: #0784bd;
+    text-decoration: underline;
+}
+
+/* Message */
+
+#msg {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 18px;
+    background: #f8fcff;
+    color: #64748b;
+    font-size: 13px;
+    border-top: 1px solid #dce8f0;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 480px) {
 
     main {
-        margin: 20px auto
+        width: 90%;
+        padding: 25px 20px;
+    }
+
+    main h2 {
+        font-size: 24px;
+    }
+
+    header p {
+        font-size: 18px;
     }
 }
