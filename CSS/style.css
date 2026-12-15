@@ -181,10 +181,16 @@ footer {
 
 .blue {
     background: #dfeaff;
-    color: #0d4bd6
+    color: #667697
 }
 
 .orange {
     background: #ffeed6;
     color: #a85a00
 }
+.login-container{
+    padding-top: 48px;
+    padding-right: 24px;
+    padding-bottom: 32px;
+    padding-left: 24px;
+ }
