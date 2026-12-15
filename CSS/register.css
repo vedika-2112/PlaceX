@@ -1,92 +1,235 @@
 @import url("style.css");
 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body {
     min-height: 100vh;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: 1fr auto
-}
-
-header {
-    grid-row: 1/span 2;
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    text-align: center;
-    padding: 40px;
-    background: linear-gradient(150deg, var(--blue), #5b3fe0);
-    color: #fff
+    background: linear-gradient(120deg, #f8fcff, #dbeafe);
+    font-family: Arial, sans-serif;
+    color: #034469;
 }
 
-header::before {
-    content: "🎓";
-    font-size: 64px
+/* Header */
+
+header {
+    background: #f8fcff;
+    padding: 22px 6%;
+    text-align: center;
+    border-bottom: 1px solid #dce8f0;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+header h2 {
+    font-size: 25px;
+    margin-bottom: 8px;
 }
 
 header p {
-    color: #e4eaff
+    font-size: 15px;
+    color: #64748b;
 }
+
+/* Main Registration Section */
 
 main {
-    align-self: center;
-    justify-self: center;
-    width: min(420px, 92%);
-    background: #fff;
-    padding: 32px;
-    border-radius: 14px;
-    box-shadow: 0 12px 35px #0d5bff1f;
-    margin-top: 30px
+    width: 92%;
+    max-width: 950px;
+    margin: 30px auto;
+    padding: 35px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(3, 68, 105, 0.12);
+    border: 1px solid #e1edf5;
 }
 
-main h2 {
-    text-align: center
-}
+/* Message */
 
-form button[type=submit] {
-    width: 100%
-}
-
-main>p {
+#msg {
     text-align: center;
-    margin-top: 12px
+    font-size: 14px;
+    margin-bottom: 15px;
 }
 
-#msg:empty {
-    display: none
+/* Form Layout */
+
+/* Upar ki row: Personal + Academic side by side */
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: start;
+    margin-bottom: 20px;
 }
 
-@media(max-width:800px) {
-    body {
-        display: block
-    }
-
-    header {
-        padding: 24px
-    }
-
-    main {
-        margin: 20px auto
-    }
+/* Teeno div ka common style */
+.form-section {
+    min-width: 0;
 }
 
-main {
-    width: min(600px, 92%);
-    margin-bottom: 10px
+/* Security div neeche, buttons se thoda gap */
+.security-section {
+    margin-bottom: 25px;
 }
 
-header {
-    position: sticky;
-    top: 0;
-    height: 100vh
+/* Password fields side by side */
+.password-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
 }
+
+/* Fieldset */
 
 fieldset {
-    margin-bottom: 14px
+    border: 1px solid #cbdde8;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    min-width: 0;
 }
 
-@media(max-width:800px) {
-    header {
-        position: static;
-        height: auto
+.form-section fieldset {
+    margin-bottom: 0;
+}
+
+legend {
+    font-size: 16px;
+    font-weight: bold;
+    padding: 0 10px;
+    color: #034469;
+}
+
+/* Labels */
+
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #034469;
+}
+
+/* Input Fields */
+
+input,
+select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #cbdde8;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    background: #f8fcff;
+    color: #034469;
+    transition: 0.3s;
+}
+
+/* Input Focus */
+
+input:focus,
+select:focus {
+    border-color: #034469;
+    box-shadow: 0 0 0 3px rgba(3, 68, 105, 0.10);
+    background: #ffffff;
+}
+
+/* Buttons */
+
+form button {
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button[type="submit"] {
+    width: 68%;
+    background: #034469;
+    color: #ffffff;
+}
+
+button[type="reset"] {
+    width: 29%;
+    background: #e2eaf0;
+    color: #034469;
+}
+
+button:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+/* Links */
+
+a {
+    color: #034469;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    color: #0784bd;
+    text-decoration: underline;
+}
+
+/* Paragraphs */
+
+main > p {
+    text-align: center;
+    color: #64748b;
+    margin-top: 18px;
+    font-size: 14px;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 18px;
+    background: #f8fcff;
+    color: #64748b;
+    font-size: 13px;
+    border-top: 1px solid #dce8f0;
+    margin-top: auto;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .form-row,
+    .password-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+
+    main {
+        width: 94%;
+        padding: 22px 16px;
+    }
+
+    fieldset {
+        padding: 15px;
+    }
+
+    button[type="submit"],
+    button[type="reset"] {
+        width: 100%;
+        margin-bottom: 10px;
     }
 }
