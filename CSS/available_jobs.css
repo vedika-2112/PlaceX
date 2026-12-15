@@ -1,186 +1,49 @@
-/* CSS for Available Jobs page */
+@import url("layout.css");
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+main>section:nth-of-type(2) form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center
 }
 
-body {
-    font-family: Arial, sans-serif;
-    background-color: #f3f6fc;
-    color: #263247;
-    line-height: 1.5;
+main>section:nth-of-type(2) label {
+    margin: 0
 }
 
-header {
-    background: linear-gradient(135deg, #172b4d, #1769e8);
-    color: white;
-    text-align: center;
-    padding: 25px 15px;
-}
-
-header h1 {
-    font-size: 27px;
-    margin-bottom: 8px;
-}
-
-header h2 {
-    font-size: 20px;
-    margin-bottom: 17px;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 0 8px;
-    font-size: 14px;
-}
-
-nav a:hover {
-    text-decoration: underline;
-}
-
-hr {
-    display: none;
-}
-
-main {
-    width: 92%;
-    max-width: 1050px;
-    margin: 28px auto;
-}
-
-main section {
-    background-color: white;
-    padding: 22px;
-    margin-bottom: 20px;
-    border-radius: 9px;
-    box-shadow: 0 3px 14px rgba(20, 40, 75, 0.06);
-}
-
-main h2 {
-    color: #172b4d;
-    font-size: 20px;
-    margin-bottom: 10px;
-}
-
-main h3 {
-    color: #1769e8;
-    font-size: 17px;
-    margin-bottom: 12px;
-}
-
-main p {
-    color: #68758a;
-    font-size: 14px;
-    margin-bottom: 8px;
-}
-
-/* Search form */
-form label {
-    display: block;
-    font-size: 13px;
-    font-weight: bold;
-    margin-bottom: 7px;
-}
-
-form input,
-form select {
-    width: 100%;
-    max-width: 450px;
-    height: 43px;
-    padding: 10px;
-    border: 1px solid #d5ddeb;
-    border-radius: 6px;
-    margin-bottom: 14px;
-    background-color: white;
-}
-
-form input:focus,
-form select:focus {
-    outline: none;
-    border-color: #1769e8;
+#search,
+#location {
+    width: 230px
 }
 
 form button {
-    padding: 11px 20px;
-    border: none;
-    border-radius: 6px;
-    background-color: #1769e8;
-    color: white;
-    font-weight: bold;
-    cursor: pointer;
+    margin: 0
 }
 
-form button:hover {
-    background-color: #1057c7;
+main>section:last-of-type {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 18px
 }
 
-/* Individual job cards */
+main>section:last-of-type>h2 {
+    grid-column: 1/-1
+}
+
 article {
-    border: 1px solid #e0e7f1;
-    border-left: 4px solid #1769e8;
-    border-radius: 8px;
-    padding: 20px;
-    margin: 16px 0;
-    background-color: #fbfcff;
-}
-
-article h3 {
-    color: #172b4d;
-    font-size: 18px;
-    margin-bottom: 13px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 18px;
+    border-top: 4px solid var(--blue)
 }
 
 article p {
-    margin-bottom: 7px;
+    margin-bottom: 4px;
+    font-size: 14px
 }
 
 article a {
     display: inline-block;
     margin-top: 10px;
-    margin-right: 10px;
-    padding: 9px 13px;
-    background-color: #1769e8;
-    color: white;
-    text-decoration: none;
-    border-radius: 5px;
-    font-size: 12px;
-    font-weight: bold;
-}
-
-article a:hover {
-    background-color: #1057c7;
-}
-
-footer {
-    text-align: center;
-    background-color: #172b4d;
-    color: #dce6f5;
-    padding: 15px;
-    font-size: 12px;
-}
-
-@media screen and (max-width: 600px) {
-    main {
-        width: 95%;
-    }
-
-    main section {
-        padding: 16px;
-    }
-
-    article {
-        padding: 15px;
-    }
-
-    article a {
-        margin-top: 8px;
-    }
-
-    nav a {
-        display: inline-block;
-        margin: 6px;
-    }
+    font-size: 13px
 }

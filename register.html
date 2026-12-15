@@ -4,9 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Student Registration</title>
-    <link rel="stylesheet" href="css/register.css">
+    <link rel="stylesheet" href="CSS/register.css">
 </head>
 
 <body>
@@ -19,7 +18,9 @@
 
     <main>
 
-        <form action="#" method="post">
+        <p id="msg"></p>
+
+        <form id="registerForm">
 
             <fieldset>
                 <legend>Personal Information</legend>
@@ -47,7 +48,6 @@
                 <br>
                 <input type="date" id="dob" name="dob" required>
                 <br><br>
-
             </fieldset>
 
             <br>
@@ -102,7 +102,6 @@
                 <input type="number" id="backlogs" name="backlogs"
                        min="0" value="0" required>
                 <br><br>
-
             </fieldset>
 
             <br>
@@ -113,7 +112,7 @@
                 <label for="password">Create Password:</label>
                 <br>
                 <input type="password" id="password" name="password"
-                       placeholder="Create a password" required>
+                       placeholder="Create a password" minlength="6" required>
                 <br><br>
 
                 <label for="confirm_password">Confirm Password:</label>
@@ -122,7 +121,6 @@
                        name="confirm_password"
                        placeholder="Re-enter your password" required>
                 <br><br>
-
             </fieldset>
 
             <br>
@@ -147,6 +145,7 @@
         <p>&copy; 2026 Student Placement Management System</p>
     </footer>
 
+    <script src="js/auth.js"></script>
 </body>
 
 </html>

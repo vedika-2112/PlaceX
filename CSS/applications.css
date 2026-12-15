@@ -1,186 +1,22 @@
-/* CSS for My Applications page */
+@import url("layout.css");
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: Arial, sans-serif;
-    background-color: #f3f6fc;
-    color: #263247;
-    line-height: 1.5;
-}
-
-header {
-    background: linear-gradient(135deg, #172b4d, #1769e8);
-    color: white;
-    text-align: center;
-    padding: 25px 15px;
-}
-
-header h1 {
-    font-size: 27px;
-    margin-bottom: 8px;
-}
-
-header h2 {
-    font-size: 20px;
-    margin-bottom: 17px;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 0 8px;
-    font-size: 14px;
-}
-
-nav a:hover {
-    text-decoration: underline;
-}
-
-hr {
-    display: none;
-}
-
-main {
-    width: 92%;
-    max-width: 1100px;
-    margin: 28px auto;
-}
-
-main section {
-    background-color: white;
-    padding: 22px;
-    margin-bottom: 20px;
-    border-radius: 9px;
-    box-shadow: 0 3px 14px rgba(20, 40, 75, 0.06);
-}
-
-main section h2 {
-    color: #172b4d;
-    font-size: 20px;
-    margin-bottom: 12px;
-}
-
-main section p {
-    color: #718096;
-    font-size: 14px;
-    margin-bottom: 12px;
-}
-
-/* Application count list */
-main section:first-child ul {
+main>section:first-of-type ul {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
     gap: 12px;
     list-style: none;
-    margin-top: 15px;
+    padding: 0
 }
 
-main section:first-child li {
-    padding: 15px;
-    background-color: #edf3ff;
-    color: #1769e8;
-    border-radius: 7px;
-    font-size: 13px;
-    font-weight: bold;
+main>section:first-of-type li {
+    background: #eaf1ff;
+    border-left: 4px solid var(--blue);
+    border-radius: 8px;
+    padding: 14px;
+    font-weight: 700
 }
 
-/* Application history table */
-main table {
-    width: 100%;
-    border-collapse: collapse;
-    margin-top: 12px;
-}
-
-main th,
-main td {
-    padding: 13px 11px;
-    border-bottom: 1px solid #e1e7f0;
-    text-align: left;
-    font-size: 13px;
-}
-
-main th {
-    background-color: #eaf1fc;
-    color: #172b4d;
-}
-
-main tr:nth-child(even) {
-    background-color: #f8faff;
-}
-
-main table a {
-    color: #1769e8;
-    text-decoration: none;
-    font-weight: bold;
-}
-
-main table a:hover {
-    text-decoration: underline;
-}
-
-/* Status guide */
-main dl {
-    margin-top: 12px;
-}
-
-main dt {
-    color: #1769e8;
-    margin-top: 12px;
-    font-size: 14px;
-}
-
-main dd {
-    color: #718096;
-    margin: 4px 0 0 18px;
-    font-size: 13px;
-}
-
-main > p a {
-    color: #1769e8;
-    text-decoration: none;
-    font-weight: bold;
-    margin: 0 8px;
-}
-
-footer {
-    text-align: center;
-    background-color: #172b4d;
-    color: #dce6f5;
-    padding: 15px;
-    font-size: 12px;
-}
-
-@media screen and (max-width: 800px) {
-    main section:first-child ul {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-@media screen and (max-width: 600px) {
-    main {
-        width: 95%;
-    }
-
-    main section {
-        padding: 16px;
-        overflow-x: auto;
-    }
-
-    main table {
-        min-width: 700px;
-    }
-
-    main section:first-child ul {
-        grid-template-columns: 1fr;
-    }
-
-    nav a {
-        display: inline-block;
-        margin: 6px;
-    }
+dd {
+    color: var(--muted);
+    margin-bottom: 8px
 }

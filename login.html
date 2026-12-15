@@ -1,22 +1,25 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login - Student Placement Management System</title>
-    <link rel="stylesheet" href="css/login.css">
+    <link rel="stylesheet" href="CSS/login.css">
 </head>
+
 <body>
     <header>
         <h1>Student Placement Management System</h1>
-        <p>login to your account</p>
+        <p>Login to your account</p>
     </header>
     <main>
         <h2>Welcome Back</h2>
-        <p>please enter your login details.</p>
+        <p>Please enter your login details.</p>
 
-        <form action="#" method="post">
+        <p id="msg"></p>
 
+        <form id="loginForm">
             <label for="email">Email:</label>
             <br>
             <input type="email" id="email" name="email" placeholder="Enter your email" required>
@@ -36,13 +39,15 @@
             <button type="submit">Login</button>
         </form>
         <p>New Student? <a href="register.html">Create an account</a></p>
-        <p>Forgot Password? <a href="forgot_password.html">Reset your password</a></p>
+        <p>Forget Password? <a href="forget_password.html">Reset your password</a></p>
         <p><a href="index.html">Back to Home</a></p>
-
     </main>
 
     <footer>
         <p>&copy; 2026 Student Placement Management System.</p>
     </footer>
+
+    <script src="js/auth.js"></script>
 </body>
+
 </html>

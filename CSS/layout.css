@@ -1,0 +1,20 @@
+/* Sidebar layout for student and admin pages */
+@import url("style.css");
+body{padding-left:240px;min-height:100vh}
+header{position:fixed;top:0;bottom:0;left:0;width:240px;background:var(--navy);color:#fff;padding:22px 14px;overflow-y:auto}
+header h1{font-size:16px;padding:0 8px 14px}
+header h1::before{content:"🎓 "}
+header h2,header p{font-size:12px;color:#9fb0d0;padding:0 8px;font-weight:400}
+nav{display:flex;flex-direction:column;gap:4px;margin-top:18px;font-size:0}
+nav a{font-size:14px;color:#d7e0f5;padding:10px 14px;border-radius:8px}
+nav a:hover{background:var(--blue);color:#fff}
+main{padding:28px;max-width:1150px}
+main>h2{font-size:1.5rem}
+main>section,main>form{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px;margin-bottom:20px;overflow-x:auto}
+main>p>a,main>a{display:inline-block;margin-right:14px}
+@media(max-width:800px){
+ body{padding-left:0}
+ header{position:static;width:auto}
+ nav{flex-direction:row;flex-wrap:wrap}
+ main{padding:16px}
+}

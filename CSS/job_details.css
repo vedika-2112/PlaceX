@@ -1,146 +1,18 @@
-/* CSS for Job Details page */
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: Arial, sans-serif;
-    background-color: #f3f6fc;
-    color: #263247;
-    line-height: 1.5;
-}
-
-header {
-    background: linear-gradient(135deg, #172b4d, #1769e8);
-    color: white;
-    text-align: center;
-    padding: 25px 15px;
-}
-
-header h1 {
-    font-size: 27px;
-    margin-bottom: 8px;
-}
-
-header h2 {
-    font-size: 20px;
-    margin-bottom: 17px;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 0 7px;
-    font-size: 14px;
-}
-
-nav a:hover {
-    text-decoration: underline;
-}
-
-hr {
-    display: none;
-}
+@import url("layout.css");
 
 main {
-    width: 92%;
-    max-width: 1000px;
-    margin: 28px auto;
+    max-width: 900px
 }
 
-main section {
-    background-color: white;
-    padding: 23px;
-    margin-bottom: 20px;
-    border-radius: 9px;
-    box-shadow: 0 3px 14px rgba(20, 40, 75, 0.06);
+main>section:first-of-type {
+    border-top: 5px solid var(--blue)
 }
 
-main section:first-child {
-    border-left: 5px solid #1769e8;
+main>section:first-of-type h2 {
+    font-size: 1.6rem
 }
 
-main h2 {
-    color: #172b4d;
-    font-size: 20px;
-    margin-bottom: 14px;
-}
-
-main p {
-    color: #68758a;
-    font-size: 14px;
-    margin-bottom: 9px;
-}
-
-main ul,
-main ol {
-    padding-left: 23px;
-    color: #58667d;
-    font-size: 14px;
-}
-
-main li {
-    margin-bottom: 8px;
-}
-
-form label {
-    display: block;
-    font-weight: bold;
-    font-size: 13px;
-    margin-bottom: 8px;
-}
-
-form input[type="file"] {
-    width: 100%;
-    max-width: 450px;
-    padding: 10px;
-    border: 1px solid #d5ddeb;
-    border-radius: 6px;
-    background-color: #f8faff;
-}
-
-form button {
-    padding: 12px 22px;
-    border: none;
-    border-radius: 6px;
-    background-color: #1769e8;
-    color: white;
-    font-weight: bold;
-    cursor: pointer;
-}
-
-form button:hover {
-    background-color: #1057c7;
-}
-
-main > p a {
-    color: #1769e8;
-    text-decoration: none;
-    font-weight: bold;
-}
-
-footer {
-    background-color: #172b4d;
-    color: #dce6f5;
-    text-align: center;
-    padding: 15px;
-    font-size: 12px;
-}
-
-@media screen and (max-width: 600px) {
-    main {
-        width: 95%;
-    }
-
-    main section {
-        padding: 17px;
-    }
-
-    nav a {
-        display: inline-block;
-        margin: 5px;
-    }
+#resume {
+    max-width: 400px;
+    display: block
 }
