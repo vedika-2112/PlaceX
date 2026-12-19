@@ -7,7 +7,7 @@
     <title>PlaceX-Register</title>
 
     <!-- CSS Link -->
-    <link rel="stylesheet" href="CSS/register.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='CSS/register.css') }}">
 </head>
 
 <body>
@@ -20,9 +20,17 @@
 
     <main>
 
-        <p id="msg"></p>
+        {% with messages = get_flashed_messages() %}
+    {% if messages %}
+        {% for message in messages %}
+            <p>{{ message }}</p>
+        {% endfor %}
+    {% endif %}
+{% endwith %}
 
-        <form id="registerForm">
+        <form id="registerForm"
+        action="{{ url_for('register') }}"
+        method="POST">
 
             <!-- Upar: Personal + Academic side by side -->
             <div class="form-row">
@@ -146,7 +154,7 @@
         <p>&copy; 2026 Student Placement Management System</p>
     </footer>
 
-    <script src="js/auth.js"></script>
+    
 </body>
 
 </html>
